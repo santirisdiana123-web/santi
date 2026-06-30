@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="id">
+
+</html>
+<meta charset="utf-8">
+<mata name="viewport" content="width=device-width,initial-scale=1.0">
+    <title>Tampilan Produk Sederhana</title>
+    <style>
+        /* CSS Dasar untuk mempercantik tampilan */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f2f5;
+            padding: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #333;
+              }
+
+        /* Wadah untuk menampung kartu produk */
+        .container {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap; /* Agar turun ke bawah jika layar sempit */
+        }
+ /* Desain Kartu Produk */
+        .card {
+            background-color: white;
+            width: 250px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            overflow: hidden;
+            text-align: center;
+            transition: transform 0.2s;
+        }
+         .card:hover {
+            transform: scale(1.05); /* Efek membesar saat disentuh mouse */
+        }
+
+        .card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .info {
+            padding: 15px;
+        }
+
+        .info h3 {
+            margin: 10px 0;
+            font-size: 18px;
+        }
+         .price {
+            color: #e63946;
+            font-weight: bold;
+            font-size: 16px;
+        }
+
+        button {
+            background-color: #1d3557;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+        button:hover {
+            background-color: #457b9d;
+        }
+    </style>
+</head>
+<body>
+    <h1>Katalog Produk</h1>
+
+    <div class="container">
+        <!-- Produk 1 -->
+        <div class="card">
+            <img src="https://share.google/RAFHtBvjw3HWSq9MV"alt="Gambar Produk">
+            <div class="info">
+                <h3>Tas Ransel</h3>
+                <p class="price">Rp 94.830*</p>
+                <button>Beli Sekarang</button>
+            </div>
+        </div>
+    </div>
+    <!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tampilan Produk Sederhana</title>
+    <style>
+        /* CSS Dasar untuk mempercantik tampilan */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f2f5;
+            padding: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #333;
+        }
+
+        /* Wadah untuk menampung kartu produk */
+        .container {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap; /* Agar turun ke bawah jika layar sempit */
+        }
+
+        /* Desain Kartu Produk */
+        .card {
+            background-color: white;
+            width: 250px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            overflow: hidden;
+            text-align: center;
+            transition: transform 0.2s;
+        }
+
+        .card:hover {
+            transform: scale(1.05); /* Efek membesar saat disentuh mouse */
+        }
+
+        .card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .info {
+            padding: 15px;
+        }
+
+        .info h3 {
+            margin: 10px 0;
+            font-size: 18px;
+        }
+
+        .price {
+            color: #e63946;
+            font-weight: bold;
+            font-size: 16px;
+        }
+
+        button {
+            background-color: #1d3557;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+
+        button:hover {
+            background-color: #457b9d;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Katalog Produk</h1>
+
+    <div class="container">
+        <!-- Produk 1 -->
+        <div class="card">
+            <img src="https://share.google/yI31DzlCRMekKVWGk"="Gambar Produk">
+            <div class="info">
+                <h3>Sepatu Sneaker</h3>
+                <p class="price">Rp 93.881*</p>
+                <button>Beli Sekarang</button>
+            </div>
+        </div>
+
+        <!-- Produk 2 -->
+        <div class="card">
+            <img src="https://share.google/RAFHtBvjw3HWSq9MV" alt="Gambar Produk">
+            <div class="info">
+                <h3>Jam Tangan</h3>
+                <p class="price">Rp 98.881*</p>
+                <button>Beli Sekarang</button>
+            </div>
+        </div>
+
+        <!-- Produk 3 -->
+        <div class="card">
+            <img src="https://share.google/KSTFuXLykXUx2YrgM="Gambar Produk">
+            <div class="info">
+                <h3>Tas Ransel</h3>
+                <p class="price">Rp 99.881*</p>
+                <button>Beli Sekarang</button>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
